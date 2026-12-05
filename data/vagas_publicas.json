@@ -151,16 +151,6 @@
       "remote": false
     },
     {
-      "key": "Grupo Fleury:Fleury:2841825",
-      "source": "Grupo Fleury",
-      "title": "Analista de Melhoria Contínua III | Vaga Afirmativa para Mulheres",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/analista-de-melhoria-continua-iii-vaga-afirmativa-para-mulheres/2841825",
-      "description": "Analista de Melhoria Contínua III | Vaga Afirmativa para Mulheres",
-      "remote": false
-    },
-    {
       "key": "Grupo Fleury:Fleury:2842049",
       "source": "Grupo Fleury",
       "title": "Analista de Laboratório II - Hematologia | Fleury",
@@ -371,6 +361,16 @@
       "remote": false
     },
     {
+      "key": "Grupo Fleury:Fleury:2843803",
+      "source": "Grupo Fleury",
+      "title": "Técnico de Laboratório I – Automação",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-de-laboratorio-i-automacao/2843803",
+      "description": "Técnico de Laboratório I – Automação",
+      "remote": false
+    },
+    {
       "key": "Grupo Fleury:Fleury:2843808",
       "source": "Grupo Fleury",
       "title": "Programa de Estágio 2027 - Auxiliar de Enfermagem",
@@ -378,6 +378,16 @@
       "location": "São Paulo, SP",
       "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/programa-de-estagio-2027-auxiliar-de-enfermagem/2843808",
       "description": "Programa de Estágio 2027 - Auxiliar de Enfermagem",
+      "remote": false
+    },
+    {
+      "key": "Grupo Fleury:Fleury:2843813",
+      "source": "Grupo Fleury",
+      "title": "Programa de Estágio 2027 - Técnico de Enfermagem",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/programa-de-estagio-2027-tecnico-de-enfermagem/2843813",
+      "description": "Programa de Estágio 2027 - Técnico de Enfermagem",
       "remote": false
     },
     {
@@ -541,16 +551,6 @@
       "remote": false
     },
     {
-      "key": "Grupo Fleury:Fleury:2845433",
-      "source": "Grupo Fleury",
-      "title": "Especialista de Seguranca de Informação I",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/especialista-de-seguranca-de-informacao-i/2845433",
-      "description": "Especialista de Seguranca de Informação I",
-      "remote": false
-    },
-    {
       "key": "Grupo Fleury:Fleury:2845485",
       "source": "Grupo Fleury",
       "title": "Técnico de Radiologia II - Unidades Fleury",
@@ -621,6 +621,26 @@
       "remote": false
     },
     {
+      "key": "Grupo Fleury:Fleury:2845652",
+      "source": "Grupo Fleury",
+      "title": "Técnico(a) de Enfermagem | Fleury SP",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-a-de-enfermagem-fleury-sp/2845652",
+      "description": "Técnico(a) de Enfermagem | Fleury SP",
+      "remote": false
+    },
+    {
+      "key": "Grupo Fleury:Fleury:2845653",
+      "source": "Grupo Fleury",
+      "title": "Técnico(a) de Enfermagem | Fleury Zona Sul",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-a-de-enfermagem-fleury-zona-sul/2845653",
+      "description": "Técnico(a) de Enfermagem | Fleury Zona Sul",
+      "remote": false
+    },
+    {
       "key": "Grupo Fleury:Fleury:2845655",
       "source": "Grupo Fleury",
       "title": "Técnico(a) de Enfermagem - Clínica de Olhos Dr. Moacir Cunha",
@@ -628,16 +648,6 @@
       "location": "São Paulo, SP",
       "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-a-de-enfermagem-clinica-de-olhos-dr-moacir-cunha/2845655",
       "description": "Técnico(a) de Enfermagem - Clínica de Olhos Dr. Moacir Cunha",
-      "remote": false
-    },
-    {
-      "key": "Grupo Fleury:Fleury:2845662",
-      "source": "Grupo Fleury",
-      "title": "Técnico(a) de Enfermagem - Saha",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-a-de-enfermagem-saha/2845662",
-      "description": "Técnico(a) de Enfermagem - Saha",
       "remote": false
     },
     {
@@ -658,16 +668,6 @@
       "location": "São Paulo, SP",
       "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/enfermeiro-a-infusoes-hospital-saha/2845680",
       "description": "Enfermeiro(a) - Infusões - Hospital Saha",
-      "remote": false
-    },
-    {
-      "key": "Grupo Fleury:Fleury:2845724",
-      "source": "Grupo Fleury",
-      "title": "Analista de Cd - Medicina Nuclear",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/analista-de-cd-medicina-nuclear/2845724",
-      "description": "Analista de Cd - Medicina Nuclear",
       "remote": false
     },
     {
@@ -3791,16 +3791,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12674983",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem | Semi Intensiva | Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem | Semi Intensiva | Morumbi",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12675952",
       "source": "Grupo Fleury",
       "title": "Enfermeiro | GAAM | Maternidade Star",
@@ -3808,36 +3798,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Enfermeiro | GAAM | Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12677013",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Limpeza | Hospital São Luiz Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Limpeza | Hospital São Luiz Morumbi",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12678591",
-      "source": "Grupo Fleury",
-      "title": "Mensageiro | Recepções| Central do Tatuape",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Mensageiro | Recepções| Central do Tatuape",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12681214",
-      "source": "Grupo Fleury",
-      "title": "Supervisor(a) de Enfermagem | UTI Adulto | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Supervisor(a) de Enfermagem | UTI Adulto | Hospital Vila Nova Star",
       "remote": false
     },
     {
@@ -5333,11 +5293,11 @@
     {
       "key": "Gupy:Rede D'Or:12984836",
       "source": "Grupo Fleury",
-      "title": "Supervisor | Relacionamento Médico | Central Tatuapé",
+      "title": "Supervisor | Relacionamento Médico | Expansão Tatuapé",
       "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
-      "description": "Supervisor | Relacionamento Médico | Central Tatuapé",
+      "description": "Supervisor | Relacionamento Médico | Expansão Tatuapé",
       "remote": false
     },
     {
@@ -5618,6 +5578,16 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Líder de Contas Médicas | Autorizações | Anália Franco",
+      "remote": false
+    },
+    {
+      "key": "Gupy:Rede D'Or:12991744",
+      "source": "Grupo Fleury",
+      "title": "Técnico Eng. Clinica | Engenharia Clínica | Expansão Tatuapé",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://rededor.gupy.io/",
+      "description": "Técnico Eng. Clinica | Engenharia Clínica | Expansão Tatuapé",
       "remote": false
     }
   ]
