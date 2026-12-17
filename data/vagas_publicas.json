@@ -371,26 +371,6 @@
       "remote": false
     },
     {
-      "key": "Grupo Fleury:Fleury:2845563",
-      "source": "Grupo Fleury",
-      "title": "Operador de Teleatendimento Avançado Concierge/Check-up - Grupo Fleury",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/operador-de-teleatendimento-avancado-concierge-check-up-grupo-fleury/2845563",
-      "description": "Operador de Teleatendimento Avançado Concierge/Check-up - Grupo Fleury",
-      "remote": false
-    },
-    {
-      "key": "Grupo Fleury:Fleury:2845579",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Segurança do Trabalho I - Fleury",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-de-seguranca-do-trabalho-i-fleury/2845579",
-      "description": "Técnico de Segurança do Trabalho I - Fleury",
-      "remote": false
-    },
-    {
       "key": "Grupo Fleury:Fleury:2845621",
       "source": "Grupo Fleury",
       "title": "Comprador I",
@@ -398,6 +378,16 @@
       "location": "São Paulo, SP",
       "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/comprador-i/2845621",
       "description": "Comprador I",
+      "remote": false
+    },
+    {
+      "key": "Grupo Fleury:Fleury:2845626",
+      "source": "Grupo Fleury",
+      "title": "Técnico de Enfermagem | Atendimento Móvel Fleury (Atendimento Domiciliar)",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-de-enfermagem-atendimento-movel-fleury-atendimento-domiciliar/2845626",
+      "description": "Técnico de Enfermagem | Atendimento Móvel Fleury (Atendimento Domiciliar)",
       "remote": false
     },
     {
@@ -448,6 +438,16 @@
       "location": "São Paulo, SP",
       "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-a-de-enfermagem-clinica-de-olhos-dr-moacir-cunha/2845655",
       "description": "Técnico(a) de Enfermagem - Clínica de Olhos Dr. Moacir Cunha",
+      "remote": false
+    },
+    {
+      "key": "Grupo Fleury:Fleury:2845662",
+      "source": "Grupo Fleury",
+      "title": "Técnico(a) de Enfermagem - Saha",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-a-de-enfermagem-saha/2845662",
+      "description": "Técnico(a) de Enfermagem - Saha",
       "remote": false
     },
     {
@@ -641,23 +641,23 @@
       "remote": false
     },
     {
-      "key": "Grupo Fleury:Fleury:2846767",
+      "key": "Grupo Fleury:Fleury:2846757",
       "source": "Grupo Fleury",
-      "title": "Técnico de Laboratório I – Citometria de Fluxo",
+      "title": "Analista de Laboratório I - Distribuição",
       "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
       "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-de-laboratorio-i-citometria-de-fluxo/2846767",
-      "description": "Técnico de Laboratório I – Citometria de Fluxo",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/analista-de-laboratorio-i-distribuicao/2846757",
+      "description": "Analista de Laboratório I - Distribuição",
       "remote": false
     },
     {
-      "key": "Grupo Fleury:Fleury:2846768",
+      "key": "Grupo Fleury:Fleury:2846758",
       "source": "Grupo Fleury",
-      "title": "Técnico de Laboratório - Imunoensaios",
+      "title": "Técnico de Laboratório I - Distribuição",
       "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
       "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-de-laboratorio-imunoensaios/2846768",
-      "description": "Técnico de Laboratório - Imunoensaios",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-de-laboratorio-i-distribuicao/2846758",
+      "description": "Técnico de Laboratório I - Distribuição",
       "remote": false
     },
     {
@@ -721,16 +721,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Eurofarma:12811933",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Suporte Jr",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://eurofarma.gupy.io/",
-      "description": "Técnico de Suporte Jr",
-      "remote": false
-    },
-    {
       "key": "Gupy:Eurofarma:12865601",
       "source": "Grupo Fleury",
       "title": "Analista Novos Negócios SR",
@@ -748,16 +738,6 @@
       "location": "São Paulo, SP",
       "url": "https://eurofarma.gupy.io/",
       "description": "Analista de Mercado PL",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Eurofarma:12899362",
-      "source": "Grupo Fleury",
-      "title": "Analista de Trade Marketing Jr",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://eurofarma.gupy.io/",
-      "description": "Analista de Trade Marketing Jr",
       "remote": false
     },
     {
@@ -1538,16 +1518,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Estágio em Administração | Recepção | Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11846528",
-      "source": "Grupo Fleury",
-      "title": "Assistente Administrativo | Zona Sul",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Assistente Administrativo | Zona Sul",
       "remote": false
     },
     {
@@ -4271,6 +4241,16 @@
       "remote": false
     },
     {
+      "key": "Gupy:Rede D'Or:12848115",
+      "source": "Grupo Fleury",
+      "title": "Analista de Informações Gerenciais Sênior | Honorários Médicos | Corporativo SP",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://rededor.gupy.io/",
+      "description": "Analista de Informações Gerenciais Sênior | Honorários Médicos | Corporativo SP",
+      "remote": false
+    },
+    {
       "key": "Gupy:Rede D'Or:12850541",
       "source": "Grupo Fleury",
       "title": "Assistente Administrativo l Tesouraria l Vila Nova Star",
@@ -4458,16 +4438,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Auxiliar de Suprimentos | Nutrição | Hospital São Luiz Itaim",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12882954",
-      "source": "Grupo Fleury",
-      "title": "Supervisor(a) de Enfermagem | Setor Emergência Adulta | Unidade São Luiz Jabaquara",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Supervisor(a) de Enfermagem | Setor Emergência Adulta | Unidade São Luiz Jabaquara",
       "remote": false
     },
     {
@@ -5738,6 +5708,26 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Coordenador de Farmácia Corporativa São Paulo (CÓPIA)",
+      "remote": false
+    },
+    {
+      "key": "Gupy:Rede D'Or:13044011",
+      "source": "Grupo Fleury",
+      "title": "Analista de Laboratorio | Laboratorio Hospital | Villa Lobos",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://rededor.gupy.io/",
+      "description": "Analista de Laboratorio | Laboratorio Hospital | Villa Lobos",
+      "remote": false
+    },
+    {
+      "key": "Gupy:Rede D'Or:13046760",
+      "source": "Grupo Fleury",
+      "title": "Analista de Ouvidoria | Anália Franco",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://rededor.gupy.io/",
+      "description": "Analista de Ouvidoria | Anália Franco",
       "remote": false
     }
   ]
