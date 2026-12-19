@@ -41,16 +41,6 @@
       "remote": false
     },
     {
-      "key": "Grupo Fleury:Fleury:2835618",
-      "source": "Grupo Fleury",
-      "title": "Vendedor Interno Junior",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/vendedor-interno-junior/2835618",
-      "description": "Vendedor Interno Junior",
-      "remote": false
-    },
-    {
       "key": "Grupo Fleury:Fleury:2835820",
       "source": "Grupo Fleury",
       "title": "Assistente de Coleta I | A+sp | Vaga Exclusiva para Pcd",
@@ -161,56 +151,6 @@
       "remote": false
     },
     {
-      "key": "Grupo Fleury:Fleury:2843720",
-      "source": "Grupo Fleury",
-      "title": "Programa de Estágio 2027 - Ressonância Magnética",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/programa-de-estagio-2027-ressonancia-magnetica/2843720",
-      "description": "Programa de Estágio 2027 - Ressonância Magnética",
-      "remote": false
-    },
-    {
-      "key": "Grupo Fleury:Fleury:2843749",
-      "source": "Grupo Fleury",
-      "title": "Programa de Estágio 2027 - Técnico em Radiologia",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/programa-de-estagio-2027-tecnico-em-radiologia/2843749",
-      "description": "Programa de Estágio 2027 - Técnico em Radiologia",
-      "remote": false
-    },
-    {
-      "key": "Grupo Fleury:Fleury:2843803",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Laboratório I – Automação",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-de-laboratorio-i-automacao/2843803",
-      "description": "Técnico de Laboratório I – Automação",
-      "remote": false
-    },
-    {
-      "key": "Grupo Fleury:Fleury:2843808",
-      "source": "Grupo Fleury",
-      "title": "Programa de Estágio 2027 - Auxiliar de Enfermagem",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/programa-de-estagio-2027-auxiliar-de-enfermagem/2843808",
-      "description": "Programa de Estágio 2027 - Auxiliar de Enfermagem",
-      "remote": false
-    },
-    {
-      "key": "Grupo Fleury:Fleury:2843813",
-      "source": "Grupo Fleury",
-      "title": "Programa de Estágio 2027 - Técnico de Enfermagem",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/programa-de-estagio-2027-tecnico-de-enfermagem/2843813",
-      "description": "Programa de Estágio 2027 - Técnico de Enfermagem",
-      "remote": false
-    },
-    {
       "key": "Grupo Fleury:Fleury:2844103",
       "source": "Grupo Fleury",
       "title": "Fonoaudiólogo - Unidades Fleury",
@@ -218,6 +158,16 @@
       "location": "São Paulo, SP",
       "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/fonoaudiologo-unidades-fleury/2844103",
       "description": "Fonoaudiólogo - Unidades Fleury",
+      "remote": false
+    },
+    {
+      "key": "Grupo Fleury:Fleury:2844126",
+      "source": "Grupo Fleury",
+      "title": "Operador de Atendimento (Recepcionista) - A+ Queiroz Filho",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/operador-de-atendimento-recepcionista-a-queiroz-filho/2844126",
+      "description": "Operador de Atendimento (Recepcionista) - A+ Queiroz Filho",
       "remote": false
     },
     {
@@ -371,16 +321,6 @@
       "remote": false
     },
     {
-      "key": "Grupo Fleury:Fleury:2845626",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem | Atendimento Móvel Fleury (Atendimento Domiciliar)",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-de-enfermagem-atendimento-movel-fleury-atendimento-domiciliar/2845626",
-      "description": "Técnico de Enfermagem | Atendimento Móvel Fleury (Atendimento Domiciliar)",
-      "remote": false
-    },
-    {
       "key": "Grupo Fleury:Fleury:2845638",
       "source": "Grupo Fleury",
       "title": "Operador(a) de Teleatendimento | Grupo Fleury",
@@ -498,6 +438,16 @@
       "location": "São Paulo, SP",
       "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-de-laboratorio-i-citogenetica/2845977",
       "description": "Técnico de Laboratório I - Citogenética",
+      "remote": false
+    },
+    {
+      "key": "Grupo Fleury:Fleury:2845978",
+      "source": "Grupo Fleury",
+      "title": "Analista de Laboratório I – Automação",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/analista-de-laboratorio-i-automacao/2845978",
+      "description": "Analista de Laboratório I – Automação",
       "remote": false
     },
     {
@@ -681,6 +631,26 @@
       "remote": false
     },
     {
+      "key": "Grupo Fleury:Fleury:2846762",
+      "source": "Grupo Fleury",
+      "title": "Técnico de Anatomia Patológica I",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-de-anatomia-patologica-i/2846762",
+      "description": "Técnico de Anatomia Patológica I",
+      "remote": false
+    },
+    {
+      "key": "Grupo Fleury:Fleury:2846763",
+      "source": "Grupo Fleury",
+      "title": "Auxiliar de Anatomia Patológica",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/auxiliar-de-anatomia-patologica/2846763",
+      "description": "Auxiliar de Anatomia Patológica",
+      "remote": false
+    },
+    {
       "key": "Grupo Fleury:Fleury:2846765",
       "source": "Grupo Fleury",
       "title": "Técnico de Laboratório I – Automação",
@@ -688,6 +658,46 @@
       "location": "São Paulo, SP",
       "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-de-laboratorio-i-automacao/2846765",
       "description": "Técnico de Laboratório I – Automação",
+      "remote": false
+    },
+    {
+      "key": "Grupo Fleury:Fleury:2846766",
+      "source": "Grupo Fleury",
+      "title": "Auxiliar de Operações Técnicas – Pré-Técnico",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/auxiliar-de-operacoes-tecnicas-pre-tecnico/2846766",
+      "description": "Auxiliar de Operações Técnicas – Pré-Técnico",
+      "remote": false
+    },
+    {
+      "key": "Grupo Fleury:Fleury:2846767",
+      "source": "Grupo Fleury",
+      "title": "Técnico de Laboratório I – Citometria de Fluxo",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-de-laboratorio-i-citometria-de-fluxo/2846767",
+      "description": "Técnico de Laboratório I – Citometria de Fluxo",
+      "remote": false
+    },
+    {
+      "key": "Grupo Fleury:Fleury:2846768",
+      "source": "Grupo Fleury",
+      "title": "Técnico de Laboratório - Imunoensaios",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-de-laboratorio-imunoensaios/2846768",
+      "description": "Técnico de Laboratório - Imunoensaios",
+      "remote": false
+    },
+    {
+      "key": "Grupo Fleury:Fleury:2846772",
+      "source": "Grupo Fleury",
+      "title": "Analista de Laboratório I – Lare",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/analista-de-laboratorio-i-lare/2846772",
+      "description": "Analista de Laboratório I – Lare",
       "remote": false
     },
     {
@@ -718,16 +728,6 @@
       "location": "São Paulo, SP",
       "url": "https://dasaatendimento.gupy.io/",
       "description": "Concierge Bilingue | Unidade Alta Panamby",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Eurofarma:12747087",
-      "source": "Grupo Fleury",
-      "title": "Analista Fiscal Jr.",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://eurofarma.gupy.io/",
-      "description": "Analista Fiscal Jr.",
       "remote": false
     },
     {
@@ -2088,16 +2088,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Técnico de Enfermagem I Ambulatório I Clínica Clinivac",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12182937",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem | CME | Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem | CME | Maternidade Star",
       "remote": false
     },
     {
@@ -3531,6 +3521,16 @@
       "remote": false
     },
     {
+      "key": "Gupy:Rede D'Or:12512830",
+      "source": "Grupo Fleury",
+      "title": "Técnico de Laboratório | Laboratório Hospital | Central Leste",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://rededor.gupy.io/",
+      "description": "Técnico de Laboratório | Laboratório Hospital | Central Leste",
+      "remote": false
+    },
+    {
       "key": "Gupy:Rede D'Or:12523639",
       "source": "Grupo Fleury",
       "title": "Analista Planejamento Pleno | Licenciamento Empresarial | Corporativo São Paulo",
@@ -3808,16 +3808,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Analista Sênior de Planejamento e Controles do Ciclo de Receitas | Corporativo SP",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12747691",
-      "source": "Grupo Fleury",
-      "title": "Analista | Serv Compart | Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Analista | Serv Compart | Anália Franco",
       "remote": false
     },
     {
