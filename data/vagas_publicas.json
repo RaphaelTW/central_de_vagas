@@ -1,16 +1,6 @@
 {
   "jobs": [
     {
-      "key": "Grupo Fleury:Fleury:2834146",
-      "source": "Grupo Fleury",
-      "title": "Operador de Atendimento II - Unidades Fleury SP",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/operador-de-atendimento-ii-unidades-fleury-sp/2834146",
-      "description": "Operador de Atendimento II - Unidades Fleury SP",
-      "remote": false
-    },
-    {
       "key": "Grupo Fleury:Fleury:2834386",
       "source": "Grupo Fleury",
       "title": "Técnico de Laboratório I - Distribuição",
@@ -18,16 +8,6 @@
       "location": "São Paulo, SP",
       "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-de-laboratorio-i-distribuicao/2834386",
       "description": "Técnico de Laboratório I - Distribuição",
-      "remote": false
-    },
-    {
-      "key": "Grupo Fleury:Fleury:2834610",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Sala (Auxiliar de Atendimento) SP | Vaga Exclusiva para Pcd",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/auxiliar-de-sala-auxiliar-de-atendimento-sp-vaga-exclusiva-para-pcd/2834610",
-      "description": "Auxiliar de Sala (Auxiliar de Atendimento) SP | Vaga Exclusiva para Pcd",
       "remote": false
     },
     {
@@ -41,26 +21,6 @@
       "remote": false
     },
     {
-      "key": "Grupo Fleury:Fleury:2835820",
-      "source": "Grupo Fleury",
-      "title": "Assistente de Coleta I | A+sp | Vaga Exclusiva para Pcd",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/assistente-de-coleta-i-a-sp-vaga-exclusiva-para-pcd/2835820",
-      "description": "Assistente de Coleta I | A+sp | Vaga Exclusiva para Pcd",
-      "remote": false
-    },
-    {
-      "key": "Grupo Fleury:Fleury:2837105",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Laboratório I – Hospitais",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-de-laboratorio-i-hospitais/2837105",
-      "description": "Técnico de Laboratório I – Hospitais",
-      "remote": false
-    },
-    {
       "key": "Grupo Fleury:Fleury:2837164",
       "source": "Grupo Fleury",
       "title": "Auxiliar de Patologia | Triagem/ Admissão",
@@ -71,16 +31,6 @@
       "remote": false
     },
     {
-      "key": "Grupo Fleury:Fleury:2840799",
-      "source": "Grupo Fleury",
-      "title": "Analista de Governança de Suprimentos Sênior | Inteligência de Compras",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/analista-de-governanca-de-suprimentos-senior-inteligencia-de-compras/2840799",
-      "description": "Analista de Governança de Suprimentos Sênior | Inteligência de Compras",
-      "remote": false
-    },
-    {
       "key": "Grupo Fleury:Fleury:2841299",
       "source": "Grupo Fleury",
       "title": "Operador de Atendimento A+ SP",
@@ -88,6 +38,16 @@
       "location": "São Paulo, SP",
       "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/operador-de-atendimento-a-sp/2841299",
       "description": "Operador de Atendimento A+ SP",
+      "remote": false
+    },
+    {
+      "key": "Grupo Fleury:Fleury:2841464",
+      "source": "Grupo Fleury",
+      "title": "Analista de Laboratorio I - Citogenética",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/analista-de-laboratorio-i-citogenetica/2841464",
+      "description": "Analista de Laboratorio I - Citogenética",
       "remote": false
     },
     {
@@ -111,6 +71,16 @@
       "remote": false
     },
     {
+      "key": "Grupo Fleury:Fleury:2843567",
+      "source": "Grupo Fleury",
+      "title": "Assistente de Coleta I - Hospital (Zona Leste)",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/assistente-de-coleta-i-hospital-zona-leste/2843567",
+      "description": "Assistente de Coleta I - Hospital (Zona Leste)",
+      "remote": false
+    },
+    {
       "key": "Grupo Fleury:Fleury:2845378",
       "source": "Grupo Fleury",
       "title": "Técnico de Enfermagem | Fleury Braz Leme",
@@ -118,6 +88,16 @@
       "location": "São Paulo, SP",
       "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-de-enfermagem-fleury-braz-leme/2845378",
       "description": "Técnico de Enfermagem | Fleury Braz Leme",
+      "remote": false
+    },
+    {
+      "key": "Grupo Fleury:Fleury:2845563",
+      "source": "Grupo Fleury",
+      "title": "Operador de Teleatendimento Avançado Concierge/Check-up - Grupo Fleury",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/operador-de-teleatendimento-avancado-concierge-check-up-grupo-fleury/2845563",
+      "description": "Operador de Teleatendimento Avançado Concierge/Check-up - Grupo Fleury",
       "remote": false
     },
     {
@@ -178,6 +158,36 @@
       "location": "São Paulo, SP",
       "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-a-de-enfermagem-clinica-de-olhos-dr-moacir-cunha/2845655",
       "description": "Técnico(a) de Enfermagem - Clínica de Olhos Dr. Moacir Cunha",
+      "remote": false
+    },
+    {
+      "key": "Grupo Fleury:Fleury:2845662",
+      "source": "Grupo Fleury",
+      "title": "Técnico(a) de Enfermagem - Saha",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-a-de-enfermagem-saha/2845662",
+      "description": "Técnico(a) de Enfermagem - Saha",
+      "remote": false
+    },
+    {
+      "key": "Grupo Fleury:Fleury:2845668",
+      "source": "Grupo Fleury",
+      "title": "Enfermeiro(a) - Oftalmologia - Moacir Cunha",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/enfermeiro-a-oftalmologia-moacir-cunha/2845668",
+      "description": "Enfermeiro(a) - Oftalmologia - Moacir Cunha",
+      "remote": false
+    },
+    {
+      "key": "Grupo Fleury:Fleury:2845680",
+      "source": "Grupo Fleury",
+      "title": "Enfermeiro(a) - Infusões - Hospital Saha",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/enfermeiro-a-infusoes-hospital-saha/2845680",
+      "description": "Enfermeiro(a) - Infusões - Hospital Saha",
       "remote": false
     },
     {
@@ -391,6 +401,16 @@
       "remote": false
     },
     {
+      "key": "Grupo Fleury:Fleury:2846759",
+      "source": "Grupo Fleury",
+      "title": "Analista de Laboratório I – Biologia Molecular",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/analista-de-laboratorio-i-biologia-molecular/2846759",
+      "description": "Analista de Laboratório I – Biologia Molecular",
+      "remote": false
+    },
+    {
       "key": "Grupo Fleury:Fleury:2846760",
       "source": "Grupo Fleury",
       "title": "Técnico de Laboratório I – Métodos Moleculares",
@@ -411,16 +431,6 @@
       "remote": false
     },
     {
-      "key": "Grupo Fleury:Fleury:2846763",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Anatomia Patológica",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/auxiliar-de-anatomia-patologica/2846763",
-      "description": "Auxiliar de Anatomia Patológica",
-      "remote": false
-    },
-    {
       "key": "Grupo Fleury:Fleury:2846765",
       "source": "Grupo Fleury",
       "title": "Técnico de Laboratório I – Automação",
@@ -438,16 +448,6 @@
       "location": "São Paulo, SP",
       "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/auxiliar-de-operacoes-tecnicas-pre-tecnico/2846766",
       "description": "Auxiliar de Operações Técnicas – Pré-Técnico",
-      "remote": false
-    },
-    {
-      "key": "Grupo Fleury:Fleury:2846767",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Laboratório I – Citometria de Fluxo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-de-laboratorio-i-citometria-de-fluxo/2846767",
-      "description": "Técnico de Laboratório I – Citometria de Fluxo",
       "remote": false
     },
     {
@@ -528,16 +528,6 @@
       "location": "São Paulo, SP",
       "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/coordenadora-de-atendimento-pardini-vaga-afirmativa-mulheres-pretas-e-pardas/2846831",
       "description": "Coordenadora de Atendimento | Pardini - Vaga Afirmativa Mulheres Pretas e Pardas",
-      "remote": false
-    },
-    {
-      "key": "Grupo Fleury:Fleury:2846857",
-      "source": "Grupo Fleury",
-      "title": "Farmacêutico(a) - Hospital Saha",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/farmaceutico-a-hospital-saha/2846857",
-      "description": "Farmacêutico(a) - Hospital Saha",
       "remote": false
     },
     {
@@ -661,6 +651,46 @@
       "remote": false
     },
     {
+      "key": "Grupo Fleury:Fleury:2847710",
+      "source": "Grupo Fleury",
+      "title": "Auxiliar de Atendimento - SP Hermes Pardini",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/auxiliar-de-atendimento-sp-hermes-pardini/2847710",
+      "description": "Auxiliar de Atendimento - SP Hermes Pardini",
+      "remote": false
+    },
+    {
+      "key": "Grupo Fleury:Fleury:2847719",
+      "source": "Grupo Fleury",
+      "title": "Técnico de Laboratório I – Hemostasia",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/tecnico-de-laboratorio-i-hemostasia/2847719",
+      "description": "Técnico de Laboratório I – Hemostasia",
+      "remote": false
+    },
+    {
+      "key": "Grupo Fleury:Fleury:2847970",
+      "source": "Grupo Fleury",
+      "title": "Supervisor (a) de Enfermagem I - Atendimento Móvel Fleury",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/supervisor-a-de-enfermagem-i-atendimento-movel-fleury/2847970",
+      "description": "Supervisor (a) de Enfermagem I - Atendimento Móvel Fleury",
+      "remote": false
+    },
+    {
+      "key": "Grupo Fleury:Fleury:2847971",
+      "source": "Grupo Fleury",
+      "title": "Supervisor (a) de Enfermagem I - Unidades Fleury",
+      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
+      "location": "São Paulo, SP",
+      "url": "https://trabalheconosco.vagas.com.br/grupo-fleury/oportunidade/supervisor-a-de-enfermagem-i-unidades-fleury/2847971",
+      "description": "Supervisor (a) de Enfermagem I - Unidades Fleury",
+      "remote": false
+    },
+    {
       "key": "Gupy:Dasa:12097813",
       "source": "Grupo Fleury",
       "title": "Supervisor (a) de Operações de Unidade - São Paulo",
@@ -678,16 +708,6 @@
       "location": "São Paulo, SP",
       "url": "https://dasaatendimento.gupy.io/",
       "description": "Recepcionista - São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Dasa:12812082",
-      "source": "Grupo Fleury",
-      "title": "Concierge Bilingue | Unidade Alta Panamby",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://dasaatendimento.gupy.io/",
-      "description": "Concierge Bilingue | Unidade Alta Panamby",
       "remote": false
     },
     {
@@ -781,16 +801,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Eurofarma:8456521",
-      "source": "Grupo Fleury",
-      "title": "Banco de Talentos - Aprendiz (Momenta)",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://eurofarma.gupy.io/",
-      "description": "Banco de Talentos - Aprendiz (Momenta)",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:11290429",
       "source": "Grupo Fleury",
       "title": "Enfermeiro(a) Maternidade e Obstetrícia | Leste Capital - São Paulo",
@@ -808,26 +818,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Enfermeiro(a) | CEMED e SADT | ABC - São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11298035",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Farmácia | Zona Sul e Centro - São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Farmácia | Zona Sul e Centro - São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11298412",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro(a) SADT/CEMED | Hospital Central Sul",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro(a) SADT/CEMED | Hospital Central Sul",
       "remote": false
     },
     {
@@ -851,166 +841,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:11499024",
-      "source": "Grupo Fleury",
-      "title": "Banco de Talentos IDOR - São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Banco de Talentos IDOR - São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11526196",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Manutenção | Hospital da Criança São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Manutenção | Hospital da Criança São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11528227",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Coleta | Ambulatório | Centro Médico Anália Franco - São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Coleta | Ambulatório | Centro Médico Anália Franco - São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11528732",
-      "source": "Grupo Fleury",
-      "title": "Encanador | Hospital Jabaquara São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "SÃO PAULO, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Encanador | Hospital Jabaquara São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11532463",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Manutenção Predial | Hospital Jabaquara São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Manutenção Predial | Hospital Jabaquara São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11532732",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Manutenção | Hospital Morumbi São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Manutenção | Hospital Morumbi São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11533547",
-      "source": "Grupo Fleury",
-      "title": "Encanador | Manutenção | Hospital Morumbi São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Encanador | Manutenção | Hospital Morumbi São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11534939",
-      "source": "Grupo Fleury",
-      "title": "Técnico em Manutenção | Hospital Morumbi São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico em Manutenção | Hospital Morumbi São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11535962",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Manutenção | Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Manutenção | Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11536036",
-      "source": "Grupo Fleury",
-      "title": "Encanador | Manutenção | Hospital Vila Isabel São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Encanador | Manutenção | Hospital Vila Isabel São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11536493",
-      "source": "Grupo Fleury",
-      "title": "Encanador | Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Encanador | Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11537415",
-      "source": "Grupo Fleury",
-      "title": "Eletricista | Manutenção | Hospital Itaim São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Eletricista | Manutenção | Hospital Itaim São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11539848",
-      "source": "Grupo Fleury",
-      "title": "Eletricista | Hospital Vila Nova Star São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Eletricista | Hospital Vila Nova Star São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11562755",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar Administrativo | Nutrição Produção | Hospital e Maternidade São Luiz Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar Administrativo | Nutrição Produção | Hospital e Maternidade São Luiz Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11563096",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar Administrativo | Laboratório Hospital | Hospital Central do Tatuapé",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar Administrativo | Laboratório Hospital | Hospital Central do Tatuapé",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11564755",
-      "source": "Grupo Fleury",
-      "title": "Copeiro | Villa Lobos",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Copeiro | Villa Lobos",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:11564824",
       "source": "Grupo Fleury",
       "title": "Eletricista | Central Leste",
@@ -1018,66 +848,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Eletricista | Central Leste",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11575203",
-      "source": "Grupo Fleury",
-      "title": "Almoxarife | São Luiz Guaianases",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Almoxarife | São Luiz Guaianases",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11575747",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Suprimentos | Almoxarifado | São Luiz Guaianases",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Suprimentos | Almoxarifado | São Luiz Guaianases",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11577772",
-      "source": "Grupo Fleury",
-      "title": "Cozinheiro Hospitalar | Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Cozinheiro Hospitalar | Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11578751",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem SADT | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem SADT | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11578770",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro(a) Centro Cirúrgico | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro(a) Centro Cirúrgico | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11580492",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem | Emergência Obstétrica | Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem | Emergência Obstétrica | Maternidade Star",
       "remote": false
     },
     {
@@ -1091,186 +861,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:11580693",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro(a) CME | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro(a) CME | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11580747",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem Uti Semi Intensiva | Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem Uti Semi Intensiva | Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11580803",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro UNI Adulto | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro UNI Adulto | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11580876",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem UNI Adulto | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem UNI Adulto | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11580882",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem UNI Adulto | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem UNI Adulto | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11580973",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro UTI Pediátrica | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro UTI Pediátrica | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11581184",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro(a) Emergência Pediátrica | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro(a) Emergência Pediátrica | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11581240",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem Emergência Pediátrica | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem Emergência Pediátrica | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11581362",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem UTI Pediátrica | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem UTI Pediátrica | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11581462",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro(a) Emergência Adulto | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro(a) Emergência Adulto | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11582874",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem CME | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem CME | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11582917",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Governança | Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Governança | Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11583777",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro(a) Pronto Socorro Obstétrico | Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro(a) Pronto Socorro Obstétrico | Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11583890",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro(a) SADT | Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro(a) SADT | Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11583981",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro(a) UTI Adulto | Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro(a) UTI Adulto | Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11587926",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro(a) SADT | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro(a) SADT | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11589817",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro UTI Neonatal | Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro UTI Neonatal | Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11604928",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar Administrativo | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar Administrativo | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:11623874",
       "source": "Grupo Fleury",
       "title": "Auxiliar de Suprimentos | Zona Sul",
@@ -1281,36 +871,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:11633066",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem Trainee UNI Adulto | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem Trainee UNI Adulto | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11638163",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Farmácia | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Farmácia | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11660974",
-      "source": "Grupo Fleury",
-      "title": "Motorista de ambulância | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Motorista de ambulância | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:11665117",
       "source": "Grupo Fleury",
       "title": "Garçom | Nutrição | Itaim | Vila Nova Star",
@@ -1318,46 +878,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Garçom | Nutrição | Itaim | Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11708583",
-      "source": "Grupo Fleury",
-      "title": "Assistente Administrativo | Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Assistente Administrativo | Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11709592",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar Administrativo | Central do Tatuapé",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar Administrativo | Central do Tatuapé",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11710284",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar Administrativo | Villa Lobos",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar Administrativo | Villa Lobos",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11715303",
-      "source": "Grupo Fleury",
-      "title": "Encanador | Central do Tatuapé",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Encanador | Central do Tatuapé",
       "remote": false
     },
     {
@@ -1381,26 +901,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:11729871",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Suprimentos | Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Suprimentos | Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11730665",
-      "source": "Grupo Fleury",
-      "title": "Farmacêutico l Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Farmacêutico l Vila Nova Star",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:11746966",
       "source": "Grupo Fleury",
       "title": "Analista de Cobrança Júnior | Corporativo São Paulo",
@@ -1408,86 +908,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Analista de Cobrança Júnior | Corporativo São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11750484",
-      "source": "Grupo Fleury",
-      "title": "Assistente Administrativo | Recurso de Glosas e Contas a Receber | São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Assistente Administrativo | Recurso de Glosas e Contas a Receber | São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11780013",
-      "source": "Grupo Fleury",
-      "title": "Estágio | Recepção | Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Estágio | Recepção | Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11781072",
-      "source": "Grupo Fleury",
-      "title": "Maqueiro | São Luiz Central Sul",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Maqueiro | São Luiz Central Sul",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11782745",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Suprimentos | Almoxarifado | Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Suprimentos | Almoxarifado | Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11828340",
-      "source": "Grupo Fleury",
-      "title": "Estágio em Administração | Recepção | Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Estágio em Administração | Recepção | Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11852729",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Suprimentos | Almoxarifado | Central do Tatuapé",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Suprimentos | Almoxarifado | Central do Tatuapé",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11852871",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Suprimentos | Almoxarifado | Villa Lobos",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Suprimentos | Almoxarifado | Villa Lobos",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11858121",
-      "source": "Grupo Fleury",
-      "title": "Eletricista | Manutenção Predial | Zona Oeste",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Eletricista | Manutenção Predial | Zona Oeste",
       "remote": false
     },
     {
@@ -1501,136 +921,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:11865176",
-      "source": "Grupo Fleury",
-      "title": "Técnico em Farmácia | Central Sul",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico em Farmácia | Central Sul",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11874596",
-      "source": "Grupo Fleury",
-      "title": "Analista Contas Médicas l Central de Autorização Pós/Pré l Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Analista Contas Médicas l Central de Autorização Pós/Pré l Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11877660",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Suprimentos | Almoxarifado | Central Sul",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Suprimentos | Almoxarifado | Central Sul",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11879551",
-      "source": "Grupo Fleury",
-      "title": "Analista de Contas Médicas l Central de Autorizaçãol Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Analista de Contas Médicas l Central de Autorizaçãol Itaim",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11880270",
-      "source": "Grupo Fleury",
-      "title": "Técnico (a) de Segurança do Trabalho l Hospital São Luiz Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico (a) de Segurança do Trabalho l Hospital São Luiz Morumbi",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11880662",
-      "source": "Grupo Fleury",
-      "title": "Técnico (a) de Segurança do Trabalho l Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico (a) de Segurança do Trabalho l Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11880878",
-      "source": "Grupo Fleury",
-      "title": "Farmacêutico l Jabaquara",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Farmacêutico l Jabaquara",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11881101",
-      "source": "Grupo Fleury",
-      "title": "Farmacêutico l Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Farmacêutico l Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11881260",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Contas Médicas l Central de Autorização l ITAIM",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Contas Médicas l Central de Autorização l ITAIM",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11881359",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar Contas Médicas | Central Autorização Pós | Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar Contas Médicas | Central Autorização Pós | Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11881718",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar Administrativo l Central de Autorização l Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar Administrativo l Central de Autorização l Morumbi",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11888023",
-      "source": "Grupo Fleury",
-      "title": "Líder de Atendimento | Leste",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Líder de Atendimento | Leste",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11890117",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Farmácia l Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Farmácia l Morumbi",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:11919910",
       "source": "Grupo Fleury",
       "title": "Engenheiro de Instalações Jr | Projetos Especiais | Corporativo São Paulo",
@@ -1638,156 +928,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Engenheiro de Instalações Jr | Projetos Especiais | Corporativo São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11920596",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar Administrativo l OPME Ciclo Receita l Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar Administrativo l OPME Ciclo Receita l Morumbi",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11938549",
-      "source": "Grupo Fleury",
-      "title": "Técnico(a) de Enfermagem | UTI Alta Complexidade | São Luiz Jabaquara",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico(a) de Enfermagem | UTI Alta Complexidade | São Luiz Jabaquara",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11941841",
-      "source": "Grupo Fleury",
-      "title": "Lactarista | Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Lactarista | Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11950607",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar Contas Médicas l Central de Autorização Pré l Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar Contas Médicas l Central de Autorização Pré l Morumbi",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11957063",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Enfermagem | Coleta domiciliar | Hospital Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Enfermagem | Coleta domiciliar | Hospital Itaim",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11962103",
-      "source": "Grupo Fleury",
-      "title": "Técnico (a) Engenharia Clínica l Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "SÃO PAULO, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico (a) Engenharia Clínica l Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11969293",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Radiologia | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Radiologia | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11972053",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem | TMO | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem | TMO | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11972296",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem I Emergência Adulto I Hospital Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem I Emergência Adulto I Hospital Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11976066",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Radiologia | SADT | Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Radiologia | SADT | Itaim",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11985908",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar Administrativo | Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar Administrativo | Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11986173",
-      "source": "Grupo Fleury",
-      "title": "Farmacêutico l Hospital da Criança",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Farmacêutico l Hospital da Criança",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11987851",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem CME | São Luiz Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem CME | São Luiz Itaim",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11989522",
-      "source": "Grupo Fleury",
-      "title": "Técnico(a) de Enfermagem | Setores SADT Ressonância Magnética + Endoscopia + Ultrasonografia | São Luiz Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico(a) de Enfermagem | Setores SADT Ressonância Magnética + Endoscopia + Ultrasonografia | São Luiz Morumbi",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:11989695",
-      "source": "Grupo Fleury",
-      "title": "Farmacêutico | São Luiz Villa Lobos",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Farmacêutico | São Luiz Villa Lobos",
       "remote": false
     },
     {
@@ -1811,46 +951,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12043388",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Governança | Villa Lobos",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Governança | Villa Lobos",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12046893",
-      "source": "Grupo Fleury",
-      "title": "Gerente Sr de Almoxarifado | Corporativo | São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Gerente Sr de Almoxarifado | Corporativo | São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12054661",
-      "source": "Grupo Fleury",
-      "title": "Analista de Microbiologia | Microbiologia | Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Analista de Microbiologia | Microbiologia | Itaim",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12060839",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Enfermagem | UNI Adulto | São Luiz Jabaquara",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Enfermagem | UNI Adulto | São Luiz Jabaquara",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12071942",
       "source": "Grupo Fleury",
       "title": "Eletricista | Anália Franco",
@@ -1858,126 +958,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Eletricista | Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12076026",
-      "source": "Grupo Fleury",
-      "title": "Farmacêutico | Hospital São Luiz Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Farmacêutico | Hospital São Luiz Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12076277",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro Auditor | São Luiz Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro Auditor | São Luiz Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12089619",
-      "source": "Grupo Fleury",
-      "title": "Encanador I Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Encanador I Morumbi",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12089669",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Manutenção I Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Manutenção I Morumbi",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12091535",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Enfermagem | Laboratório Hospital | São Luiz Jabaquara",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Enfermagem | Laboratório Hospital | São Luiz Jabaquara",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12096727",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Suprimentos | Nutrição | Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Suprimentos | Nutrição | Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12098697",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro I SADT I Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro I SADT I Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12159937",
-      "source": "Grupo Fleury",
-      "title": "Técnico(a) de Enfermagem | UTI Pediátrica | Hospital da Criança",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico(a) de Enfermagem | UTI Pediátrica | Hospital da Criança",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12160600",
-      "source": "Grupo Fleury",
-      "title": "Copeiro | Central Sul",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Copeiro | Central Sul",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12170044",
-      "source": "Grupo Fleury",
-      "title": "Analista Contas Médicas l Central de Autorização Pré l Santa Isabel",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Analista Contas Médicas l Central de Autorização Pré l Santa Isabel",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12170223",
-      "source": "Grupo Fleury",
-      "title": "Analista Contas Médicas l Faturamento l Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Analista Contas Médicas l Faturamento l Itaim",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12170393",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar Contas Médicas l Faturamento l Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar Contas Médicas l Faturamento l Itaim",
       "remote": false
     },
     {
@@ -2001,66 +981,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12200362",
-      "source": "Grupo Fleury",
-      "title": "Técnico Enfermagem I SADT I Hospital Jabaquara",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico Enfermagem I SADT I Hospital Jabaquara",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12201596",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Enfermagem | CME | São Luiz Jabaquara",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Enfermagem | CME | São Luiz Jabaquara",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12201912",
-      "source": "Grupo Fleury",
-      "title": "Técnico(a) de Laboratório | Laboratório Hospital | São Luiz Jabaquara",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico(a) de Laboratório | Laboratório Hospital | São Luiz Jabaquara",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12202913",
-      "source": "Grupo Fleury",
-      "title": "Estagiário Gestão de Governança | Zona Sul | São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Estagiário Gestão de Governança | Zona Sul | São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12215462",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar Contas Médicas l Auditoria Contas Externo l Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar Contas Médicas l Auditoria Contas Externo l Itaim",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12262302",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro - TMO/Oncologia | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro - TMO/Oncologia | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12263197",
       "source": "Grupo Fleury",
       "title": "Técnico(a) de Enfermagem Hemodinâmica | Hospital Vila Nova Star",
@@ -2068,16 +988,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Técnico(a) de Enfermagem Hemodinâmica | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12265029",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Contas Médicas | Central Leste",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Contas Médicas | Central Leste",
       "remote": false
     },
     {
@@ -2361,16 +1271,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12280906",
-      "source": "Grupo Fleury",
-      "title": "Copeiro | Central Tatuapé",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Copeiro | Central Tatuapé",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12280960",
       "source": "Grupo Fleury",
       "title": "Enfermeiro UTI Pediátrica | Leste Capital - São Paulo",
@@ -2388,16 +1288,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Enfermeiro UNI Adulto | Zona Sul e Centro - São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12281027",
-      "source": "Grupo Fleury",
-      "title": "Nutricionista Clínico | Central Tatuapé",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Nutricionista Clínico | Central Tatuapé",
       "remote": false
     },
     {
@@ -2518,16 +1408,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Enfermeiro(a) Centro Cirúrgico | Leste Capital - São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12283380",
-      "source": "Grupo Fleury",
-      "title": "Técnico (a) Segurança do Trabalho l SESMT l Santa Isabel",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico (a) Segurança do Trabalho l SESMT l Santa Isabel",
       "remote": false
     },
     {
@@ -2708,16 +1588,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Enfermeiro(a) UTI Neo | ABC - São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12287657",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Suprimentos | Zona Sul - São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Suprimentos | Zona Sul - São Paulo",
       "remote": false
     },
     {
@@ -2981,226 +1851,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12305125",
-      "source": "Grupo Fleury",
-      "title": "Farmacêutico | Central Sul",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Farmacêutico | Central Sul",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12305991",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem UTI Adulto | Hospital Central Sul",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem UTI Adulto | Hospital Central Sul",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12313153",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem Emergência Adulto | Hospital Central Sul",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem Emergência Adulto | Hospital Central Sul",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12313396",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem UNI Adulto | Hospital Central Sul",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem UNI Adulto | Hospital Central Sul",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12313465",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem SADT/CEMED | Hospital Central Sul",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem SADT/CEMED | Hospital Central Sul",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12313503",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem Centro Cirúrgico | Hospital Central Sul",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem Centro Cirúrgico | Hospital Central Sul",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12313637",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro UTI Adulto | Hospital Central Sul",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro UTI Adulto | Hospital Central Sul",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12313669",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro(a) Emergência Adulto | Hospital Central Sul",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro(a) Emergência Adulto | Hospital Central Sul",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12313813",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro UNI Adulto | Hospital Central Sul",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro UNI Adulto | Hospital Central Sul",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12313861",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro(a) Centro Cirúrgico | Hospital Central Sul",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro(a) Centro Cirúrgico | Hospital Central Sul",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12314028",
-      "source": "Grupo Fleury",
-      "title": "Recepcionista | Hospital Central Sul",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Recepcionista | Hospital Central Sul",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12314070",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Enfermagem | Hospital Central Sul",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Enfermagem | Hospital Central Sul",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12321413",
-      "source": "Grupo Fleury",
-      "title": "Farmacêutico | Central Leste",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Farmacêutico | Central Leste",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12331056",
-      "source": "Grupo Fleury",
-      "title": "Analista Contas Médicas l Superintendência Operacional l Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Analista Contas Médicas l Superintendência Operacional l Itaim",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12331393",
-      "source": "Grupo Fleury",
-      "title": "Farmacêutico l Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Farmacêutico l Itaim",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12336339",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Contas Médicas | Central Sul",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Contas Médicas | Central Sul",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12376180",
-      "source": "Grupo Fleury",
-      "title": "Técnico (a) Segurança do Trabalho l SESMT l Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico (a) Segurança do Trabalho l SESMT l Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12381957",
-      "source": "Grupo Fleury",
-      "title": "Técnico(a) de Enfermagem | Emergência Adulto | São Luiz Jabaquara",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico(a) de Enfermagem | Emergência Adulto | São Luiz Jabaquara",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12383506",
-      "source": "Grupo Fleury",
-      "title": "Analista de Laboratório | Laboratório Hospital | São Luiz Jabaquara",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Analista de Laboratório | Laboratório Hospital | São Luiz Jabaquara",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12397154",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro | Uni Maternidade | Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro | Uni Maternidade | Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12400095",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Contas Médicas | OPME | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Contas Médicas | OPME | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12406911",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar Administrativo | OPME Ciclo Receita | Hospital São Luiz Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar Administrativo | OPME Ciclo Receita | Hospital São Luiz Morumbi",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12414056",
       "source": "Grupo Fleury",
       "title": "Analista Sênior de Projetos em Ciclo da Receita Hospitalar | Corporativo São Paulo",
@@ -3211,36 +1861,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12420704",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Enfermagem | Centro Cirurgico | São Luiz Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Enfermagem | Centro Cirurgico | São Luiz Morumbi",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12425684",
-      "source": "Grupo Fleury",
-      "title": "Farmacêutico l Santa Isabel",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Farmacêutico l Santa Isabel",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12426672",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Limpeza | Hospital São Luiz Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Limpeza | Hospital São Luiz Morumbi",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12438330",
       "source": "Grupo Fleury",
       "title": "Auxiliar de Suprimentos | Almoxarifado | Morumbi",
@@ -3248,66 +1868,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Auxiliar de Suprimentos | Almoxarifado | Morumbi",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12440445",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro Auditor l Auditoria Contas In Loco l Auditoria Contas Externo l Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro Auditor l Auditoria Contas In Loco l Auditoria Contas Externo l Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12440460",
-      "source": "Grupo Fleury",
-      "title": "Técnico (a) de Engenharia Clínica I Jabaquara",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico (a) de Engenharia Clínica I Jabaquara",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12455443",
-      "source": "Grupo Fleury",
-      "title": "Ajudante de Cozinha | Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Ajudante de Cozinha | Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12458031",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar Administrativo | Nutrição | Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar Administrativo | Nutrição | Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12460542",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Contas Médicas | São Luiz Villa Lobos",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Contas Médicas | São Luiz Villa Lobos",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12463134",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Suprimentos | Zona Sul - São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "SÃO PAULO, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Suprimentos | Zona Sul - São Paulo",
       "remote": false
     },
     {
@@ -3351,36 +1911,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12466544",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Laboratório | Laboratório | Analia Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Laboratório | Laboratório | Analia Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12469393",
-      "source": "Grupo Fleury",
-      "title": "Assistente Administrativo | Contas Médicas | São Luiz Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Assistente Administrativo | Contas Médicas | São Luiz Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12475879",
-      "source": "Grupo Fleury",
-      "title": "Farmacêutico l Itaim l Temporário",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Farmacêutico l Itaim l Temporário",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12483581",
       "source": "Grupo Fleury",
       "title": "Analista de Laboratório | Laboratório | Anália Franco",
@@ -3421,26 +1951,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12503647",
-      "source": "Grupo Fleury",
-      "title": "Ajudante de Cozinha | Villa Lobos",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Ajudante de Cozinha | Villa Lobos",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12512830",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Laboratório | Laboratório Hospital | Central Leste",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Laboratório | Laboratório Hospital | Central Leste",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12523639",
       "source": "Grupo Fleury",
       "title": "Analista Planejamento Pleno | Licenciamento Empresarial | Corporativo São Paulo",
@@ -3448,56 +1958,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Analista Planejamento Pleno | Licenciamento Empresarial | Corporativo São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12532485",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Enfermagem | CME | São Luiz Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Enfermagem | CME | São Luiz Morumbi",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12545919",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Coleta | Laboratório Hospital | Central Leste",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Coleta | Laboratório Hospital | Central Leste",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12550245",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Farmácia l Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Farmácia l Morumbi",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12553279",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Radiologia | Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Radiologia | Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12553484",
-      "source": "Grupo Fleury",
-      "title": "Motorista | Setor Serviços Compartilhado",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Motorista | Setor Serviços Compartilhado",
       "remote": false
     },
     {
@@ -3511,46 +1971,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12564260",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro Auditor | São Luiz Villa Lobos",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro Auditor | São Luiz Villa Lobos",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12565134",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Farmácia l Santa Isabel",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Farmácia l Santa Isabel",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12565261",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Farmácia l Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Farmácia l Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12570691",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Enfermagem | SADT | São Luiz Jabaquara",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Enfermagem | SADT | São Luiz Jabaquara",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12593343",
       "source": "Grupo Fleury",
       "title": "Técnico de Laboratório | Laboratório Hospital | Morumbi",
@@ -3558,46 +1978,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Técnico de Laboratório | Laboratório Hospital | Morumbi",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12597545",
-      "source": "Grupo Fleury",
-      "title": "Motorista| Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Motorista| Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12628844",
-      "source": "Grupo Fleury",
-      "title": "Nutricionista Clínico | Villa Lobos",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Nutricionista Clínico | Villa Lobos",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12630151",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Engenharia Clínica I Santa Isabel",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Engenharia Clínica I Santa Isabel",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12631350",
-      "source": "Grupo Fleury",
-      "title": "Tecnico(a) de Enfermagem | UNI Adulto | São Luiz Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Tecnico(a) de Enfermagem | UNI Adulto | São Luiz Morumbi",
       "remote": false
     },
     {
@@ -3611,56 +1991,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12666171",
-      "source": "Grupo Fleury",
-      "title": "Nutricionista Clínico | Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Nutricionista Clínico | Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12666244",
-      "source": "Grupo Fleury",
-      "title": "ENFERMEIRO AUDITOR l SANTA ISABEL",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "ENFERMEIRO AUDITOR l SANTA ISABEL",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12667943",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Contas Médicas | OPME | Hospital São Luiz Itaim I Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Contas Médicas | OPME | Hospital São Luiz Itaim I Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12675952",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro | GAAM | Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro | GAAM | Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12682480",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro | Educação Continuada| Hospital São Luiz Jabaquara",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro | Educação Continuada| Hospital São Luiz Jabaquara",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12687551",
       "source": "Grupo Fleury",
       "title": "Técnico de Enfermagem | UTI Neo Natal | Maternidade Star",
@@ -3671,26 +2001,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12691739",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Farmácia | Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Farmácia | Itaim",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12693096",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem | Uni Maternidade | Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem | Uni Maternidade | Maternidade Star",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12693594",
       "source": "Grupo Fleury",
       "title": "Técnico de Enfermagem | Centro Obstétrico | Maternidade Star",
@@ -3698,36 +2008,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Técnico de Enfermagem | Centro Obstétrico | Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12697927",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Contas Médicas | Central Tatuapé",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Contas Médicas | Central Tatuapé",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12707273",
-      "source": "Grupo Fleury",
-      "title": "Copeiro | Anália Franco",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Copeiro | Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12723875",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Laboratório | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Laboratório | Hospital Vila Nova Star",
       "remote": false
     },
     {
@@ -3751,66 +2031,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12749677",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro | Pronto Atendimento Adulto e Obstétrico| São Luiz Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro | Pronto Atendimento Adulto e Obstétrico| São Luiz Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12755881",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro | UTI Neonatal Cardiologia | Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro | UTI Neonatal Cardiologia | Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12757160",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem | UTI Semi - Intensiva Adulto | Hospital São Luiz Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem | UTI Semi - Intensiva Adulto | Hospital São Luiz Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12757314",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem | UNI Materna| Hospital São Luiza Maternidade Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem | UNI Materna| Hospital São Luiza Maternidade Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12757478",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro Rotina I Unidade de Internação adulto I Hospital Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro Rotina I Unidade de Internação adulto I Hospital Itaim",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12757751",
-      "source": "Grupo Fleury",
-      "title": "Técnico Enfermagem I Endoscopia I Hospital São Luiz Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico Enfermagem I Endoscopia I Hospital São Luiz Itaim",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12762773",
       "source": "Grupo Fleury",
       "title": "Técnico de Engenharia Clínica I Zona Sul e Oeste",
@@ -3818,56 +2038,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Técnico de Engenharia Clínica I Zona Sul e Oeste",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12764963",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro(a) | Hemodinâmica | Hospital Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro(a) | Hemodinâmica | Hospital Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12765385",
-      "source": "Grupo Fleury",
-      "title": "Analista Contas Médicas l Tesouraria l Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Analista Contas Médicas l Tesouraria l Morumbi",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12772023",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Segurança do Trabalho l SESMT l SANTA ISABEL",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Segurança do Trabalho l SESMT l SANTA ISABEL",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12776173",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem | UTI Alta Complexidade | Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem | UTI Alta Complexidade | Itaim",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12777067",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro | Centro Cirúrgico | Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro | Centro Cirúrgico | Itaim",
       "remote": false
     },
     {
@@ -3881,46 +2051,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12781301",
-      "source": "Grupo Fleury",
-      "title": "Mensageiro | Laboratório | Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Mensageiro | Laboratório | Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12793877",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro I Endoscopia I Hospital Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro I Endoscopia I Hospital Itaim",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12794394",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Laboratório I Laboratório Hospital I Hospital Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Laboratório I Laboratório Hospital I Hospital Itaim",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12794516",
-      "source": "Grupo Fleury",
-      "title": "Analista de Laboratório I Laboratório Hospital I Hospital Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Analista de Laboratório I Laboratório Hospital I Hospital Itaim",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12798978",
       "source": "Grupo Fleury",
       "title": "Auxiliar de Suprimentos | Almoxarifado | Jabaquara",
@@ -3928,16 +2058,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Auxiliar de Suprimentos | Almoxarifado | Jabaquara",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12799190",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro | Educação Continuada | Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro | Educação Continuada | Itaim",
       "remote": false
     },
     {
@@ -3971,26 +2091,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12826792",
-      "source": "Grupo Fleury",
-      "title": "Analista de Planejamento Operacional Pleno | Controle de Operações | São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Analista de Planejamento Operacional Pleno | Controle de Operações | São Paulo",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12833905",
-      "source": "Grupo Fleury",
-      "title": "Consultor Corporativo de Estacionamento | Operações Hospitalares e Expansão | Corporativo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Consultor Corporativo de Estacionamento | Operações Hospitalares e Expansão | Corporativo",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12835107",
       "source": "Grupo Fleury",
       "title": "Lactarista | Villa Lobos",
@@ -4021,26 +2121,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12838226",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro Auditor l Central Autorização Pré l Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro Auditor l Central Autorização Pré l Itaim",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12843889",
-      "source": "Grupo Fleury",
-      "title": "Analista de Anato Patológica - Macroscopia | São Luiz Jabaquara",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Analista de Anato Patológica - Macroscopia | São Luiz Jabaquara",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12847839",
       "source": "Grupo Fleury",
       "title": "Recepcionista I Santa Isabel",
@@ -4058,16 +2138,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Analista de Informações Gerenciais Sênior | Honorários Médicos | Corporativo SP",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12850541",
-      "source": "Grupo Fleury",
-      "title": "Assistente Administrativo l Tesouraria l Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Assistente Administrativo l Tesouraria l Vila Nova Star",
       "remote": false
     },
     {
@@ -4101,16 +2171,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12859883",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro Auditor l Auditoria de Contas Externo l Santa Isabel",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro Auditor l Auditoria de Contas Externo l Santa Isabel",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12862299",
       "source": "Grupo Fleury",
       "title": "Mensageiro| Almoxarifado | São Luiz Morumbi",
@@ -4128,16 +2188,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Técnico de Engenharia Clínica I Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12862776",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Laboratório | Microbiologia | Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Laboratório | Microbiologia | Itaim",
       "remote": false
     },
     {
@@ -4211,16 +2261,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12875648",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Enfermagem I Laboratório I Hospital Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Enfermagem I Laboratório I Hospital Itaim",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12878755",
       "source": "Grupo Fleury",
       "title": "Mensageiro | Recepção | Villa Lobos",
@@ -4248,16 +2288,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Auxiliar de Suprimentos | Nutrição | Hospital São Luiz Itaim",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12892048",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Enfermagem I Unidade de Internação I Hospital Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Enfermagem I Unidade de Internação I Hospital Itaim",
       "remote": false
     },
     {
@@ -4331,26 +2361,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12916718",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar Contas Médicas l Auditoria Contas Externo l Jabaquara.",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar Contas Médicas l Auditoria Contas Externo l Jabaquara.",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12917300",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Enfermagem - CME - Hospital São Luiz Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Enfermagem - CME - Hospital São Luiz Itaim",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12921133",
       "source": "Grupo Fleury",
       "title": "Técnico de Nutrição | Anália Franco",
@@ -4391,36 +2401,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12937865",
-      "source": "Grupo Fleury",
-      "title": "Técnico(a) de Enfermagem | Setores UNI Adulto | São Luiz Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico(a) de Enfermagem | Setores UNI Adulto | São Luiz Morumbi",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12938305",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro(a) | Setor UNI Adulto | Hospital São Luiz Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro(a) | Setor UNI Adulto | Hospital São Luiz Morumbi",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12938472",
-      "source": "Grupo Fleury",
-      "title": "Tecnico(a) de Enfermagem | Setor Emergência Pediatrica | Unidade Hospital São Luiz Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Tecnico(a) de Enfermagem | Setor Emergência Pediatrica | Unidade Hospital São Luiz Morumbi",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12939060",
       "source": "Grupo Fleury",
       "title": "Auxiliar de Farmácia| São Luiz Anália Franco",
@@ -4428,26 +2408,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Auxiliar de Farmácia| São Luiz Anália Franco",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12939699",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro(a) | Setor Emergência Adulta | Hospital São Luiz Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro(a) | Setor Emergência Adulta | Hospital São Luiz Morumbi",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12943827",
-      "source": "Grupo Fleury",
-      "title": "Líder de Farmácia l Farmácia l Vila Nova Star",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Líder de Farmácia l Farmácia l Vila Nova Star",
       "remote": false
     },
     {
@@ -4511,16 +2471,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12952128",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar Contas Médicas l Tesouraria l Itaim",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar Contas Médicas l Tesouraria l Itaim",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12953046",
       "source": "Grupo Fleury",
       "title": "Líder de Limpeza | Hospital São Luiz Morumbi",
@@ -4538,16 +2488,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Auxiliar de Rouparia | Hospital São Luiz Morumbi",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12953334",
-      "source": "Grupo Fleury",
-      "title": "Auxiliar de Enfermagem | Setor Emergência Adulta | Hospital São Luiz Jabaquara",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Auxiliar de Enfermagem | Setor Emergência Adulta | Hospital São Luiz Jabaquara",
       "remote": false
     },
     {
@@ -4628,26 +2568,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Técnico de Enfermagem UTI Adulto | Vila Nova Star",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12955316",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro(a) | Setor Emergência Adulta | Hospital São Luiz Jabaquara",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro(a) | Setor Emergência Adulta | Hospital São Luiz Jabaquara",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12955744",
-      "source": "Grupo Fleury",
-      "title": "Enfermeiro(a) Rotina Referência | Setor UTI Adulto | Hospital São Luiz Jabaquara",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Enfermeiro(a) Rotina Referência | Setor UTI Adulto | Hospital São Luiz Jabaquara",
       "remote": false
     },
     {
@@ -4821,16 +2741,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12988231",
-      "source": "Grupo Fleury",
-      "title": "Encanador | Hospital São Luís Jabaquara São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Encanador | Hospital São Luís Jabaquara São Paulo",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12988562",
       "source": "Grupo Fleury",
       "title": "Enfermeiro(a) | CME | Expansão Central do Tatuapé",
@@ -4851,16 +2761,6 @@
       "remote": false
     },
     {
-      "key": "Gupy:Rede D'Or:12988872",
-      "source": "Grupo Fleury",
-      "title": "Técnico de Manutenção I Hospital São Luís Morumbi",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico de Manutenção I Hospital São Luís Morumbi",
-      "remote": false
-    },
-    {
       "key": "Gupy:Rede D'Or:12988903",
       "source": "Grupo Fleury",
       "title": "Enfermeiro(a) | Emergência Adulto | Expansão Central do Tatuapé",
@@ -4878,16 +2778,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Técnico de Enfermagem | Emergência Adulto | Hospital Central do Tatuapé",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12989069",
-      "source": "Grupo Fleury",
-      "title": "Eletricista | Hospital São Luís Morumbi São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Eletricista | Hospital São Luís Morumbi São Paulo",
       "remote": false
     },
     {
@@ -4918,16 +2808,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Eletricista | Manutenção Predial | Hospital Central do Tatuapé",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12989732",
-      "source": "Grupo Fleury",
-      "title": "Eletricista | Hospital São Luís Jabaquara São Paulo",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Eletricista | Hospital São Luís Jabaquara São Paulo",
       "remote": false
     },
     {
@@ -5048,26 +2928,6 @@
       "location": "São Paulo, SP",
       "url": "https://rededor.gupy.io/",
       "description": "Técnico de Laboratório | Laboratório Hospital | Expansão Central do Tatuapé",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12994292",
-      "source": "Grupo Fleury",
-      "title": "Técnico(a) de Enfermagem | Setores UNI Adulto | Hospital Santa Isabel",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Técnico(a) de Enfermagem | Setores UNI Adulto | Hospital Santa Isabel",
-      "remote": false
-    },
-    {
-      "key": "Gupy:Rede D'Or:12994333",
-      "source": "Grupo Fleury",
-      "title": "Analista de Laboratório | Laboratório Hospital | Hospital Santa Isabel",
-      "company": "Grupo Fleury / Fleury / a+ / Hermes Pardini / Genesis",
-      "location": "São Paulo, SP",
-      "url": "https://rededor.gupy.io/",
-      "description": "Analista de Laboratório | Laboratório Hospital | Hospital Santa Isabel",
       "remote": false
     },
     {
